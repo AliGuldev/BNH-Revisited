@@ -1,0 +1,41 @@
+html {
+    background-color: #fff3f3;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 50px;
+    background-color: #ffffff;
+    color: #333;
+    text-align: center;
+    border-width: 1px;
+    border: solid;
+}
+h1 {
+    color: #2c3e50;
+}
+#result {
+    font-size: 1.2em;
+    padding: 15px;
+    background-color: #b4b4b4;
+    margin-top: 20px;
+    font-weight: bold;
+    text-align: center;
+    margin: auto;
+    border: solid 1px ;
+}
+ul {
+    display: inline-block;
+    text-align: left;
+}
+#list {
+    text-align: center;
+}
+#gameEnd {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    width: 300px;
+    height: 300px;
+    
+    margin: auto;
+}

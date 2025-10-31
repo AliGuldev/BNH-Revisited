@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="author" content="Ali Gul">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bear Hunter Ninja Game Part 3</title>
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+    <h2>Bear, Ninja, Hunter</h2>
+    <h3>Play against the Computer!</h3>
+
+    <div id="list">
+    <ul>
+  <li>The Bear Beats the Hunter.</li>
+  <li>The Hunter beats the Ninja.</li>
+  <li>And the Ninja beats the Bear.</li>
+</ul>
+</div>
+<p>Click a button below to select your choice.</p>
+
+<hr>
+    <button onclick="bear()" id="Bear" type="button">Bear</button>
+    <button onclick="ninja()" id="Ninja" type="button">Ninja</button>
+    <button onclick="hunter()" id="Hunter" type="button">Hunter</button>
+<hr>
+
+<div id="gameEnd" style="display: none;">
+<p id="result"></p>
+
+    <p>Your Wins: <span id="playerwins"></span></p>
+    <p>Computer Wins: <span id="computerwins"></span></p>
+
+
+    <hr>
+<button onclick="resetGame()" id="playagain" type="button">Play Again?</button>
+    <hr>
+</div>
+    <script src="js/script.js"></script>
+</body>
+</html>
